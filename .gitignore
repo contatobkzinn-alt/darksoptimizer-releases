@@ -1,0 +1,19 @@
+# Nunca versionar código-fonte, credenciais ou arquivos locais
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.pdb
+*.map
+node_modules/
+app-src/
+src/
+dist/
+Output/
+*.asar
+*.exe
+*.dll
+*.zip
+*.7z
